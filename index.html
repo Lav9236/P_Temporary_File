@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavakush ❤️ Priya | Happy New Year 2027</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Full-Screen Celestial Sky Background -->
+    <div class="sky-container">
+        <div class="aurora-glow"></div>
+        <div class="moon"></div>
+        <div id="stars-container"></div>
+        <div id="hearts-container"></div>
+    </div>
+
+    <!-- Top Full-Width Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">Lavakush <span class="heart-beat">❤️</span> Priya</div>
+
+        <nav class="nav-links">
+            <button class="nav-btn active" onclick="showPage('page1', this)">Home</button>
+            <button class="nav-btn" onclick="showPage('page2', this)">Love Letter</button>
+            <button class="nav-btn" onclick="showPage('page3', this)">Our Gallery</button>
+            <button class="nav-btn" onclick="showPage('page4', this)">Why You</button>
+            <button class="nav-btn" onclick="showPage('page5', this)">2027 Surprise</button>
+        </nav>
+
+        <!-- Top Corner Music Play/Pause Button -->
+        <button id="music-toggle" class="music-btn" onclick="toggleMusic()" title="Play/Pause Music">
+            <span id="music-icon">🔇</span> <span id="music-text">Music Off</span>
+        </button>
+    </header>
+
+    <!-- Full-Screen Main Viewport -->
+    <main class="fullscreen-wrapper">
+
+        <!-- PAGE 1: Hero Full-Screen Welcome -->
+        <section id="page1" class="page active">
+            <div class="hero-content fade-in">
+                <span class="badge">✨ A New Chapter Together • 2027 ✨</span>
+                <h1 class="royal-title">Happy New Year 2027,<br><span class="script-highlight">Meri Pyari Priya</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Aaj ke is romantic pal me, <b>Tumhare Babu</b> ki taraf se tumhare liye ek chhota sa
+                    tohfa. Saal to badal gaya but tumhari chahat aaj bhi pahale din jaisa hi hai.
+                </p>
+                <div class="hero-actions">
+                    <button class="glow-btn" onclick="startExperience()">Open Your Letter 💌</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: Full-Screen Romantic Letter -->
+        <section id="page2" class="page">
+            <div class="section-full fade-in">
+                <h2 class="section-heading">Dil Ki Baat, Sirf Tumhare Liye 💌</h2>
+                <div class="parchment-letter">
+                    <p class="salutation">My dear Madam Ji,</p>
+                    <p>
+                        
+                        जैसे-जैसे यह साल 2026 बीता और अब हम आख़िरकार 2027 में कदम रख रहे हैं—जब मैं इस साल के आख़िरी दिनों
+                        में बैठकर अपने बीते हुए पूरे साल को याद करता हूँ और सोचता हूँ कि मेरे साथ सबसे अच्छा क्या हुआ,
+                        तो सबसे पहले सिर्फ़ तुम नज़र आती हो।
+                    </p>
+                    <p>
+                        जब से तुम मेरी ज़िंदगी में आई हो, न दिन का पता चला और न ही रात का। न कॉलेज में होने का एहसास हुआ
+                        और न ही रूम पर अकेले रहकर कभी बोरियत महसूस हुई। तुम्हारे होने से हर पल बस खूबसूरत बन गया।
+                    </p>
+                    <p>
+                        और मेरे साथ सबसे अच्छी बात यह हुई कि तुमने मुझे खुलकर जीना सिखाया । तुमने मुझे
+                        लोगों में घुलना-मिलना सिखाया और मेरे अंदर छिपे मेरे असली रूप (actual image) से मेरी पहचान कराई।
+                        यह सब कुछ सिर्फ़ और सिर्फ़ तुम्हारी वजह से ही मुमकिन हो पाया है।
+                    </p>
+                    <p>
+                        इन सब के लिए तुम्हारा दिल से शुक्रिया... एक बार नहीं, बल्कि अनगिनत बार शुक्रिया।
+                        और नए साल के इस मौके पर मैं एक बार फिर से तुमसे बस इतना कहना चाहता हूँ...
+                    </p>
+                    <p class="letter-sign">तुम्हारे दिल के आशियाने का मुसाफ़िर-ए-खास,<br><span>लवकुश ❤️</span></p>
+                </div>
+                <div class="nav-footer">
+                    <button class="outline-btn" onclick="showPage('page1')">⬅ Home</button>
+                    <button class="glow-btn" onclick="showPage('page3')">Hamari Yaadein Dekho 📸</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: Full-Width Uncropped Photo Gallery -->
+        <section id="page3" class="page">
+            <div class="section-full fade-in">
+                <h2 class="section-heading">Humare Khoobsurat Pal ✨</h2>
+                <p class="section-sub">Chalo is naye saal ke starting aur hamare pyar ke pure ek saal complete hone par
+                    2026 ke hasin jaurney ko yaad karte hai jab ham ek sath kuchh khubsurat pal bitaye the</p>
+
+                <!-- Dynamic Scalable Masonry Gallery -->
+                <div id="gallery-grid" class="masonry-gallery"></div>
+
+                <div class="nav-footer">
+                    <button class="outline-btn" onclick="showPage('page2')">⬅ Letter</button>
+                    <button class="glow-btn" onclick="showPage('page4')">Aage Dekho ✨</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: Full-Width Interactive Love Cards -->
+        <section id="page4" class="page">
+            <div class="section-full fade-in">
+                <h2 class="section-heading">Why You Are matter for me 🌟</h2>
+                <p class="section-sub">Tap on card to see something from my heart ♥️</p>
+
+                <div class="reasons-grid">
+                    <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-emoji">🌙</span>
+                                <h3>Hamara 1 saal ka safar</h3>
+                                <small>(Tap to flip)</small>
+                            </div>
+                            <div class="flip-card-back">
+                                Maine tumhe 1 saal pahale propose kiya aur dekhate hi dekhate vo saal tumhare saath aise
+                                bita ki pata hi nahi chala aur usaki vajah sirf tum ho ♥️.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-emoji">💫</span>
+                                <h3>Tumhara Saath</h3>
+                                <small>(Tap to flip)</small>
+                            </div>
+                            <div class="flip-card-back">
+                                Tumne meri life me aakar vo saari khwahishe puri ki jo maine apane school life ke dauran
+                                college life socha tha .
+                                Thanks for Everything😘♥️
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-emoji">💖</span>
+                                <h3>tumhare liye mera pyar</h3>
+                                <small>(Tap to flip)</small>
+                            </div>
+                            <div class="flip-card-back">
+                                Tum mere life ka ek unforgatable memory ban chuki ho mai chah kar bhi tumhe nahi bhula
+                                sakta,pata nahi hamara future kya hai but mai jaha bhi rahunga jis bhi condition me
+                                rahunga mai tumhe hamesha yaad karunga.🥰
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-emoji">🥂</span>
+                                <h3>2027 Ka Vaada</h3>
+                                <small>(Tap to flip)</small>
+                            </div>
+                            <div class="flip-card-back">
+                                Har relationship me jhagade hote hain but,
+                                Ham chahe kitanahu bhi jhagada kar le but ham kabhi ek dusare se communication ka rasta
+                                nahi band karenge.🤝
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-footer">
+                    <button class="outline-btn" onclick="showPage('page3')">⬅ Gallery</button>
+                    <button class="glow-btn" onclick="showPage('page5')">New year 2027 Surprise 🎁</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: Full-Screen Grand Finale Gift Box -->
+        <section id="page5" class="page">
+            <div class="hero-content fade-in">
+                <h2 class="section-heading">A Special 2027 Promise 🎁</h2>
+                <p id="gift-instruction" class="section-sub">Tap on Gift box chhotu!</p>
+
+                <div class="gift-container" id="giftBox" onclick="openSurprise()">
+                    <div class="gift-glow"></div>
+                    <div class="gift-emoji">🎁</div>
+                    <span class="tap-hint">Tap Me!</span>
+                </div>
+
+                <div id="surprise-message" class="finale-box hidden">
+                    <h3 class="royal-title">I Love You Forever, Priya! 💖</h3>
+                    <p>
+                        Meri Shubhkamana hai ki ham sath sath is naye saal me apane apane career ke nayi uchaiyon ko
+                        chhuye aur hamesha saath rahene ki kosis kare kisi bhi type ke relation ke saath! aur ekdusare
+                        ko hamesha pyar karate rahe.
+                    </p>
+                    <p class="finale-sign">— Tumhara Lav 🥂✨</p>
+                    <button class="glow-btn" onclick="triggerLoveShower()">Want to see More Love 💕</button>
+                </div>
+
+                <div class="nav-footer">
+                    <button class="outline-btn" onclick="showPage('page1')">Start From Beginning 🔄</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Fullscreen Lightbox Modal (Photo par click karne par poori screen par dikhegi) -->
+    <div id="lightbox" class="lightbox hidden" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img id="lightbox-img" src="" alt="Lavakush and Priya Memory">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
